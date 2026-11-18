@@ -143,3 +143,8 @@ footer {
     font-size: 0.9em;
     text-align: center;
 }
+
+.legal summary {
+    cursor: pointer;
+    font-weight: bold;
+}
