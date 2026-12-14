@@ -155,12 +155,11 @@ footer {
     display: inline-block;
     width: 1em;
     height: 1em;
-    margin-left: 0.2em;
     vertical-align: -0.125em;
     background: currentColor;
     mask: url(github.svg) center / contain no-repeat;
 }
 
-.github:not(:empty)::before {
-    margin-right: 0.3em;
+.members .name .github::before {
+    margin-left: 0.2em;
 }
